@@ -1,0 +1,1 @@
+This page will contain links for all individual template pages. At some point I want to include images of the templates. I will make an image free list like this once I have enough templates that an image page would be huge.
